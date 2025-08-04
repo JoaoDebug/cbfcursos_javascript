@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For in and of</title>
+</head>
+<body>
+    <p>Java</p>
+    <p>Script</p>
+    <p>Ecma</p>
+    <script>
+        const object = document.getElementsByTagName("p")
+        for (o in object) {
+            console.log(o)
+        }
+
+        for (o of object) {
+            console.log(o)
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>do while</title>
+</head>
+<body>
+    <script>
+        // DO WHILE
+        /*
+        do {
+            var resposta = Number(prompt("digite sua senha"))
+        } while (resposta !== 1234)
+        console.log("Acesso permitido")
+        */
+
+        // WHILE
+        /*
+        let senha = 0
+        while (senha !== 1234) {
+            senha = Number(prompt("Digite a senha"))
+        }
+        console.log("Autorizado")
+        */
+
+        // FOR
+        let tentativa = 10
+        for (i = 0; i !== 1234; tentativa--) {
+            i = Number(prompt("Você tem " + tentativa + " tentativas.Qual a senha?"))
+            if (tentativa == 1) {
+                break
+            }
+        }
+        console.log(tentativa == 1 ? "Tentativas zeradas, renicie o site." : "Acesso liberado")
+    </script>
+</body>
+</html>

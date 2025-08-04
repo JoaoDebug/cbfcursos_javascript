@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt_br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>map</title>
+</head>
+<body>
+    <h1>Método MAP</h1>
+    <p>JavaScript</p>
+    <p>TypeScripe</p>
+    <p>PHP</p>
+    <script>
+        let a = document.getElementsByTagName("p")
+        a = [...a]
+        a.map((e,i) => {
+            if (i == 1)
+            e.innerHTML = "MUDEI"
+        })
+    </script>
+</body>
+</html>
